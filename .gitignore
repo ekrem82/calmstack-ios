@@ -1,0 +1,5 @@
+build/
+Pods/
+*.xcuserstate
+DerivedData/
+.DS_Store
